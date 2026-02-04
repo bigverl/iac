@@ -1,0 +1,10 @@
+name: pokefinder-app
+description: app deployment for pokefinder project
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-typescript
